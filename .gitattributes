@@ -1,0 +1,4 @@
+# The paper archive is checksummed byte-for-byte on Windows and Unix.
+reproducibility/code/08_ergm/** -text
+reproducibility/data/08_ergm/selected/** -text
+reproducibility/results/08_ergm/selected/** -text
